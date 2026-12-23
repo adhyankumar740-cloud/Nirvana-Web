@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nirvana.is-a.dev/sitemap.xml
